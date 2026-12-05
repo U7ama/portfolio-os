@@ -522,8 +522,8 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
         },
         {
             "id": "website",
-            "label": "Main Portfolio",
-            "url": "https://usamaaslam.site/"
+            "label": "Portfolio",
+            "url": "https://portfolio.usamaaslam.site/"
         },
         {
             "id": "github",

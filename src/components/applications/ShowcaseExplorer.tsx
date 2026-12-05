@@ -31,7 +31,7 @@ const ShowcaseExplorer: React.FC<ShowcaseExplorerProps> = (props) => {
             closeWindow={props.onClose}
             onInteract={props.onInteract}
             minimizeWindow={props.onMinimize}
-            bottomLeftText={'© Copyright 2022 Usama Aslam'}
+            bottomLeftText={`© Copyright ${new Date().getFullYear()} Usama Aslam`}
         >
             <Router>
                 <div className="site-page">
