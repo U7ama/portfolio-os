@@ -569,9 +569,9 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "location": "Remote (Gujranwala)",
             "period": "Jul 2024 - Present",
             "website": "https://www.upwork.com/freelancers/~0132997a5f96d10b1f",
-            "summary": "Provide freelance full-stack development services to clients through Upwork.",
+            "summary": "Deliver full-stack web products, backend API integrations, and production troubleshooting for clients across 18 fixed-price and hourly Upwork contracts.",
             "details": [
-                "Work independently through Upwork on full-stack development."
+                "Manage requirements scoping, implementation, cloud deployment, and clean handoff documentation independently through Upwork."
             ]
         },
         {
@@ -581,10 +581,10 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "location": "Remote (Gujranwala)",
             "period": "Aug 2024 - Sep 2026",
             "website": "https://www.alignav.com/",
-            "summary": "Developed dashboards, edge services, and AI tools for an AV/IoT monitoring platform covering 5,000+ connected devices.",
+            "summary": "Developed asset-management dashboards, Azure IoT edge services, a Windows monitoring client, and cited AI troubleshooting tools for an AV/IoT platform covering 5,000+ connected devices.",
             "details": [
                 "Led development of Next.js asset-management and monitoring dashboards for 5,000+ connected devices, with telemetry from edge services and cloud infrastructure.",
-                "Developed edge services and a C# Windows monitoring client connected to Azure IoT Hub.",
+                "Developed Azure IoT Hub edge services and a C# Windows monitoring client, and updated device reporting to transmit full state readings on value changes with lightweight periodic heartbeats between updates.",
                 "Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.",
                 "Added AI-assisted import mapping and validation warnings, with human review before records are saved.",
                 "Managed deployment pipelines using Azure DevOps and Docker."
@@ -816,18 +816,20 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "id": "deviceops-ai-copilot",
             "title": "DeviceOps AI Copilot",
             "category": "Applied AI / SaaS / IoT",
-            "featuredOrder": null,
-            "summary": "An AI copilot for device-operations teams, with multi-tenant RAG, cited troubleshooting guidance, approval-gated workflows, signed n8n automation, and an Expo technician app.",
+            "featuredOrder": 3,
+            "summary": "Evidence-backed equipment incident investigation and recovery platform combining bounded AI specialists, mobile field evidence capture, human approvals, and verified recovery checks.",
             "details": [
-                "Built a TypeScript workspace with Next.js, PostgreSQL Row-Level Security, pgvector semantic retrieval, PostgreSQL full-text search, and reciprocal-rank fusion for cited troubleshooting guidance.",
-                "Implemented Zod-validated diagnoses and bounded, tenant-scoped read-only tool workflows, with prompt-injection defenses, approval-gated incident proposals, idempotency, audit events, and durable, reconnectable SSE run timelines.",
-                "Added pg-boss workers and a transactional outbox, signed n8n incident routing with replay protection, and a read-only MCP adapter over authorized application services.",
-                "Created an Expo technician app with secure sign-in, room and device context, reconnectable run status, citations, uncertainty indicators, and approval status.",
-                "Added a 40-case evaluation suite plus unit, API-smoke, contract, MCP, and load checks for retrieval quality, output validity, isolation, retries, and failure handling."
+                "Built a multi-tenant TypeScript workspace using Next.js, PostgreSQL Row-Level Security, pgvector semantic retrieval, full-text search, and reciprocal-rank fusion so investigations rely strictly on authorized tenant evidence and citations.",
+                "Engineered bounded Network, System, and Power specialist investigations followed by a Critic review via Python Strands and invocation-scoped MCP tools, alongside restricted container analysis for CSV telemetry charts and acoustic spectra.",
+                "Enforced permission boundaries in the backend: model recommendations cannot bypass roles, self-approve, or close an incident without exact proposal hashes, CSRF/idempotent approval gates, and three fresh healthy recovery observations across affected devices.",
+                "Added an Expo mobile companion app for room/device field photo capture, checksum verification, and quarantine scanning, plus signed webhook and replay-protected n8n incident notifications.",
+                "Verified reliability with a 40-case evaluation suite plus unit, API-smoke, contract, MCP, and load checks covering retrieval quality, output schema validity, tenant isolation, retries, and failure handling."
             ],
             "technologies": [
                 "Next.js",
                 "TypeScript",
+                "Python",
+                "Strands",
                 "PostgreSQL",
                 "pgvector",
                 "Drizzle ORM",
@@ -838,7 +840,8 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
                 "Playwright",
                 "Docker",
                 "MCP",
-                "SSE"
+                "SSE",
+                "AWS AgentCore"
             ],
             "links": [
                 {
@@ -861,10 +864,10 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "title": "AlignAV Monitoring",
             "category": "AI / SaaS / IoT",
             "featuredOrder": 1,
-            "summary": "Asset management and real-time monitoring for 5,000+ connected AV/IoT devices, with live room telemetry and AI troubleshooting guidance.",
+            "summary": "Asset management and real-time monitoring for 5,000+ connected AV/IoT devices, with state-change telemetry optimization and citation-grounded AI troubleshooting.",
             "details": [
                 "Built a multi-tenant Next.js dashboard with Cosmos DB and WebSockets for live device status and room telemetry.",
-                "Developed edge services and a C# Windows monitoring client communicating with Azure IoT Hub.",
+                "Developed Azure IoT Hub edge services and a C# Windows monitoring client, updating reporting to send full state payloads only when values change while maintaining lightweight periodic heartbeats.",
                 "Implemented a tenant-scoped, read-only AI assistant providing cited troubleshooting guidance from authorized room/device data and knowledge articles.",
                 "Added AI-assisted import mapping and validation warnings, with human review before records are saved."
             ],
@@ -891,7 +894,7 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "id": "copilot-travel",
             "title": "Copilot Travel",
             "category": "Travel / Web Component",
-            "featuredOrder": 3,
+            "featuredOrder": null,
             "summary": "A reusable flight-search and booking web component delivered through Xecutors for integration into existing websites.",
             "details": [
                 "Built a Next.js/TypeScript frontend and packaged it as a reusable web component with Stencil.js and Bit.",
@@ -1177,18 +1180,13 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "title": "InfoLatch",
             "category": "Agency / Website",
             "featuredOrder": null,
-            "summary": "A responsive website presenting a software-development agency, its services, process, and client work.",
+            "summary": "Built a responsive web application presenting a software-development agency's services, process, and portfolio.",
             "details": [],
             "technologies": [
                 "Next.js",
                 "Tailwind CSS"
             ],
-            "links": [
-                {
-                    "label": "Website",
-                    "url": "https://infolatch.uk/"
-                }
-            ],
+            "links": [],
             "videos": []
         },
         {
