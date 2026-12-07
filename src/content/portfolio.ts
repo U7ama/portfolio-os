@@ -1342,7 +1342,7 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "id": "development",
             "label": "Development",
             "items": [
-                "Claude Code and OpenAI Codex for AI-assisted development, with engineering review and validation.",
+                "Claude Code, OpenAI Codex, Antigravity, and Ollama for AI-assisted development and local model workflows, with engineering review and validation.",
                 "Visual Studio Code with the Atom One Dark theme and Operator Mono for day-to-day development.",
                 "Brave as the primary browser for development and general use.",
                 "React for component-oriented frontend development.",
