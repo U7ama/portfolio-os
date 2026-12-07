@@ -566,7 +566,7 @@ export const FALLBACK_PORTFOLIO: PortfolioDataV1 = {
             "id": "freelance-upwork",
             "role": "Full Stack Engineer",
             "organization": "Freelance via Upwork",
-            "location": "Remote (Gujranwala)",
+            "location": "Remote (Lahore)",
             "period": "Jul 2024 - Present",
             "website": "https://www.upwork.com/freelancers/~0132997a5f96d10b1f",
             "summary": "Deliver full-stack web products, backend API integrations, and production troubleshooting for clients across 18 fixed-price and hourly Upwork contracts.",
